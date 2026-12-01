@@ -231,7 +231,7 @@
   import type { ArtDrawerExpose } from '@/components/core/drawers/art-drawer/types'
   import ArtEntitySummary from '@/components/core/surfaces/art-entity-summary/index.vue'
   import ArtSectionCard from '@/components/core/surfaces/art-section-card/index.vue'
-  import ScmContractAttachments from '../../../components/scm-contract-attachments.vue'
+  import ScmContractAttachments from '@scm/views/components/scm-contract-attachments.vue'
   import { formatCurrencyValue } from '@/utils/ui/format'
   import { createFriendlySupabaseError } from '@/utils/supabase/error'
   import { useUnitDisplayNames } from '@/hooks/core/useUnitDisplayNames'

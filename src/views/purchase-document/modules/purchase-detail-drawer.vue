@@ -252,7 +252,7 @@
 </template>
 
 <script setup lang="ts">
-  import ScmContractAttachments from '@scm/components/scm-contract-attachments.vue'
+  import ScmContractAttachments from '@scm/views/components/scm-contract-attachments.vue'
   import ArtDescriptions from '@/components/core/base/art-descriptions/index.vue'
   import type { ArtDescriptionItem } from '@/components/core/base/art-descriptions/types'
   import ArtDrawer from '@/components/core/drawers/art-drawer/index.vue'

@@ -516,7 +516,7 @@
   import ArtSectionCard from '@/components/core/surfaces/art-section-card/index.vue'
   import ArtEntitySummary from '@/components/core/surfaces/art-entity-summary/index.vue'
   import { useAuth } from '@/hooks/core/useAuth'
-  import ScmContractAttachments from '../../../components/scm-contract-attachments.vue'
+  import ScmContractAttachments from '@scm/views/components/scm-contract-attachments.vue'
   import ArtAsyncState from '@/components/core/feedback/art-async-state/index.vue'
   import { useArtOverlaySession } from '@/hooks/core/useArtOverlay'
   import ArtTable, { type ArtTableExpose } from '@/components/core/tables/art-table/index.vue'

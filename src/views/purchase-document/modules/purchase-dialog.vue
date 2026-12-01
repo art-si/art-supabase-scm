@@ -528,7 +528,7 @@
   import ArtTableSingleSelect from '@/components/core/forms/art-data-select/table-single.vue'
   import ArtTableMultipleSelect from '@/components/core/forms/art-data-select/table-multiple.vue'
   import type { DataSelectColumn } from '@/components/core/forms/art-data-select/types'
-  import ScmContractAttachments from '@scm/components/scm-contract-attachments.vue'
+  import ScmContractAttachments from '@scm/views/components/scm-contract-attachments.vue'
   import ArtSectionCard from '@/components/core/surfaces/art-section-card/index.vue'
   import ArtEntitySummary from '@/components/core/surfaces/art-entity-summary/index.vue'
   import ArtTable, { type ArtTableExpose } from '@/components/core/tables/art-table/index.vue'

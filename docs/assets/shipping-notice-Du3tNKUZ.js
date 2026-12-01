@@ -1,0 +1,1 @@
+import{Mn as e,Zn as t,wn as n}from"./icon-CjM4hVYo.js";import{t as r}from"./scm-document-workspace-oEH2Vr6g.js";var i=e({name:`ScmShippingNotice`,__name:`index`,setup(e){return(e,i)=>(t(),n(r,{kind:`shipping_notice`}))}});export{i as default};
