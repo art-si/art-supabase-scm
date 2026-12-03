@@ -1,1 +1,0 @@
-import{Mn as e,Zn as t,wn as n}from"./icon-CjM4hVYo.js";import{t as r}from"./art-permission-guard-CpNR-cgN.js";var i=e({name:`Exception403`,__name:`index`,setup(e){return(e,i)=>(t(),n(r,{"force-denied":``,"resource-name":`目标页面`,"show-relogin":``,"viewport-centered":``}))}});export{i as default};

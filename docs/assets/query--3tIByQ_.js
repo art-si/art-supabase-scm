@@ -1,1 +1,0 @@
-import{in as e,on as t}from"./sys-CQq1MPfa.js";var n=(n,r)=>(r?.readTenantId!==void 0&&(r.readTenantId!==null&&e(r.readTenantId),n=n.setHeader(t(),r.readTenantId??``)),r?.signal?n.abortSignal(r.signal):n);export{n as t};
