@@ -1,0 +1,1 @@
+import{An as e,Sn as t,Yn as n}from"./icon-DyyCf1_K.js";import{t as r}from"./purchase-workspace-BIA4vwMs.js";var i=e({name:`ScmPurchaseRequest`,__name:`index`,setup(e){return(e,i)=>(n(),t(r,{kind:`purchase_request`}))}});export{i as default};

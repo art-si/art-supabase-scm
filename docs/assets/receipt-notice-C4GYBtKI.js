@@ -1,0 +1,1 @@
+import{An as e,Sn as t,Yn as n}from"./icon-DyyCf1_K.js";import{t as r}from"./purchase-workspace-BIA4vwMs.js";var i=e({name:`ScmReceiptNotice`,__name:`index`,setup(e){return(e,i)=>(n(),t(r,{kind:`receipt_notice`}))}});export{i as default};

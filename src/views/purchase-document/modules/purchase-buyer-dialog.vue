@@ -5,6 +5,7 @@
   </ArtDialog>
 </template>
 <script setup lang="ts">
+  import { validateArtFormForSubmit } from '@/utils/form/validate-art-form'
   import ArtDialog from '@/components/core/dialogs/art-dialog/index.vue'
   import type { ArtDialogExpose } from '@/components/core/dialogs/art-dialog/types'
   import ArtForm from '@/components/core/forms/art-form/index.vue'
@@ -41,7 +42,7 @@
       confirmText: '保存采购员',
       onConfirm: async () => {
         try {
-          await formRef.value?.validate()
+          if (!(await validateArtFormForSubmit(formRef.value))) return false
           await batchScmPurchaseDocuments('buyer', form.selections, form.data.buyer)
           ElMessage.success('采购员已更新')
           emit('success')

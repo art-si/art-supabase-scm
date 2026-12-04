@@ -1,1 +1,0 @@
-import{Mn as e,Zn as t,wn as n}from"./icon-DBthXvJz.js";import{t as r}from"./scm-document-workspace-DhlQzZQH.js";var i=e({name:`ScmSalesQuotation`,__name:`index`,setup(e){return(e,i)=>(t(),n(r,{kind:`sales_quotation`}))}});export{i as default};

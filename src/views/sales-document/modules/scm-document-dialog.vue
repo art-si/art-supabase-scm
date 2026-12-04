@@ -488,6 +488,7 @@
 </template>
 
 <script setup lang="tsx">
+  import { validateArtFormForSubmit } from '@/utils/form/validate-art-form'
   import { ElButton } from 'element-plus'
   import { useUnitDisplayNames } from '@/hooks/core/useUnitDisplayNames'
   import { cloneDeep, omit, uniq } from 'lodash-es'
@@ -2248,7 +2249,7 @@
         activeTab.value = 'base'
         await nextTick()
       }
-      if (!(await headerFormRef.value?.validate())) return false
+      if (!(await validateArtFormForSubmit(headerFormRef.value))) return false
       if (revision !== openRevision) return false
       if (kind.value === 'sales_contract' && activeTab.value !== 'lines') {
         activeTab.value = 'lines'

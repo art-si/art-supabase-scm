@@ -73,6 +73,7 @@
 </template>
 
 <script setup lang="tsx">
+  import { validateArtFormForSubmit } from '@/utils/form/validate-art-form'
   import { ElInputNumber, ElMessage, ElOption, ElSelect, type FormRules } from 'element-plus'
   import ArtDialog from '@/components/core/dialogs/art-dialog/index.vue'
   import ArtAsyncState from '@/components/core/feedback/art-async-state/index.vue'
@@ -345,7 +346,7 @@
       return false
     }
     try {
-      if (!(await formRef.value?.validate())) return false
+      if (!(await validateArtFormForSubmit(formRef.value))) return false
       const feeValidation = await feeTableRef.value?.validate()
       if (feeValidation && !feeValidation.valid) {
         ElMessage.warning(feeValidation.firstError?.message ?? '请完善附加费用')

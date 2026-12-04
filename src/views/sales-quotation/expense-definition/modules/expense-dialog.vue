@@ -15,6 +15,7 @@
 </template>
 
 <script setup lang="ts">
+  import { validateArtFormForSubmit } from '@/utils/form/validate-art-form'
   import { useDictionaryOptions } from '@/hooks/core/useDictionaryOptions'
   import type { FormRules } from 'element-plus'
   import ArtDialog from '@/components/core/dialogs/art-dialog/index.vue'
@@ -143,7 +144,7 @@
     api: ArtDialogExpose<OpenOptions>
   ): Promise<boolean> {
     try {
-      if (!(await formRef.value?.validate())) return false
+      if (!(await validateArtFormForSubmit(formRef.value))) return false
       const id = recordId.value
       api.setOptions({ loadingText: '正在保存报价费用…' })
       api.setLoading(true)
