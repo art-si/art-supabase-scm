@@ -1,1 +1,0 @@
-import{Mn as e,Zn as t,wn as n}from"./icon-DBthXvJz.js";import{t as r}from"./scm-document-workspace-Dqa622TG.js";var i=e({name:`ScmSalesContract`,__name:`index`,setup(e){return(e,i)=>(t(),n(r,{kind:`sales_contract`}))}});export{i as default};

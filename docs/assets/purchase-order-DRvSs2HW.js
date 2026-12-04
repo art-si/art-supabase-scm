@@ -1,1 +1,0 @@
-import{Mn as e,Zn as t,wn as n}from"./icon-DBthXvJz.js";import{t as r}from"./purchase-workspace-zUMnXNcw.js";var i=e({name:`ScmPurchaseOrder`,__name:`index`,setup(e){return(e,i)=>(t(),n(r,{kind:`purchase_order`,"prepayment-permission":`ScmPurchaseOrder:Push`}))}});export{i as default};
